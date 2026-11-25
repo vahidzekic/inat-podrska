@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>INAT: Novi Pazar podrška</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* Layout: one narrow reading column, language switch at top, privacy then support. */
+:root{
+  --bg:#f6f4ef; --fg:#1d1b18; --muted:#5f5a52; --line:#ddd6ca; --accent:#0f7c7a; --chip:#e9e4da;
+  --display:"Archivo",system-ui,sans-serif; --body:"Source Serif 4",Georgia,serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#15181a;--fg:#ece8e1;--muted:#a59f95;--line:#2d3336;--accent:#4fc4c0;--chip:#232a2d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15181a;--fg:#ece8e1;--muted:#a59f95;--line:#2d3336;--accent:#4fc4c0;--chip:#232a2d;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+main{max-width:40rem;margin:0 auto;display:grid;gap:2.5rem}
+header{display:grid;gap:.6rem}
+.brand{font-family:var(--display);font-weight:800;letter-spacing:.14em;font-size:.8rem;color:var(--accent);text-transform:uppercase}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2rem,6vw,2.8rem);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-weight:700;font-size:1.35rem;margin:0 0 .4rem;text-wrap:balance}
+h3{font-family:var(--display);font-weight:700;font-size:1rem;margin:1.2rem 0 .2rem}
+p,ul{margin:.4rem 0}
+ul{padding-left:1.2rem}
+.meta{color:var(--muted);font-size:.9rem}
+.switch{display:flex;gap:.5rem;flex-wrap:wrap}
+.switch button{font:600 .85rem var(--display);border:1px solid var(--line);background:var(--chip);color:var(--fg);padding:.35rem .8rem;border-radius:999px;cursor:pointer}
+.switch button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.switch button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+section{border-top:1px solid var(--line);padding-top:1.5rem}
+.contact{font-family:var(--display);font-weight:700;color:var(--accent)}
+</style>
+</head>
+<body>
+
+
+<main>
+  <header>
+    <div class="brand">INAT: Novi Pazar</div>
+    <h1 id="t-title">Privatnost i podrška</h1>
+    <div class="switch" role="group" aria-label="Jezik / Language">
+      <button id="lang-bs" aria-pressed="true">Bosanski</button>
+      <button id="lang-en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <div lang="bs" id="bs">
+    <section id="privatnost">
+      <h2>Politika privatnosti</h2>
+      <p class="meta">Važi od 25. 11. 2026. Programer: Vahid Zekić.</p>
+      <p>INAT: Novi Pazar je igra za jednog igrača. Ne prikupljamo, ne čuvamo i ne dijelimo nikakve lične podatke.</p>
+      <h3>Šta igra ne radi</h3>
+      <ul>
+        <li>Nema naloga, prijave ni registracije.</li>
+        <li>Nema reklama, analitike ni praćenja (tracking).</li>
+        <li>Ne koristi lokaciju, kameru, mikrofon, kontakte ni fotografije.</li>
+        <li>Ne šalje podatke na naše servere. Igra nema svoje servere.</li>
+      </ul>
+      <h3>Šta ostaje na tvom telefonu</h3>
+      <p>Napredak u igri i podešavanja čuvaju se samo na tvom uređaju. Kad obrišeš igru, brišu se i ti podaci.</p>
+      <h3>Apple</h3>
+      <p>Ako u podešavanjima iPhonea dozvoliš dijeljenje dijagnostike s programerima, Apple nam može poslati anonimne izvještaje o rušenju aplikacije. To kontrolišeš ti, u Podešavanja › Privatnost i sigurnost › Analitika i poboljšanja.</p>
+      <h3>Djeca</h3>
+      <p>Igra ne prikuplja podatke ni od koga, pa ni od djece.</p>
+      <h3>Promjene</h3>
+      <p>Ako igra jednom dobije online igru ili druge funkcije koje koriste podatke, ovu stranicu ćemo ažurirati prije te verzije.</p>
+    </section>
+    <section id="podrska">
+      <h2>Podrška</h2>
+      <p>Imaš problem, pronašao si grešku ili imaš prijedlog? Otvori prijavu (issue) i navedi model iPhonea, verziju iOS-a i šta se desilo.</p>
+      <p>Kontakt: <a class="contact" href="https://github.com/vahidzekic/inat-podrska/issues">prijavi problem na GitHubu</a></p>
+      <h3>Česta pitanja</h3>
+      <p><strong>Na kojim uređajima radi?</strong> Na iPhoneu s iOS 17 ili novijim. Igra se položeno (landscape).</p>
+      <p><strong>Treba li internet?</strong> Ne. Igra radi bez interneta.</p>
+      <p><strong>Ima li krvi?</strong> Nema. Borba je bez krvi.</p>
+      <p><strong>Jesu li likovi i radnje stvarni?</strong> Ne. Svi likovi, radnje i marke auta su izmišljeni. Grad je napravljen prema podacima © OpenStreetMap contributors.</p>
+    </section>
+  </div>
+
+  <div lang="en" id="en" hidden>
+    <section>
+      <h2>Privacy Policy</h2>
+      <p class="meta">Effective 25 November 2026. Developer: Vahid Zekić.</p>
+      <p>INAT: Novi Pazar is a single-player game. We do not collect, store or share any personal data.</p>
+      <h3>What the game does not do</h3>
+      <ul>
+        <li>No accounts, sign-in or registration.</li>
+        <li>No ads, analytics or tracking.</li>
+        <li>No access to location, camera, microphone, contacts or photos.</li>
+        <li>No data is sent to our servers. The game has no servers of its own.</li>
+      </ul>
+      <h3>What stays on your phone</h3>
+      <p>Game progress and settings are stored only on your device and are removed when you delete the game.</p>
+      <h3>Apple</h3>
+      <p>If you choose to share diagnostics with app developers in your iPhone settings, Apple may send us anonymous crash reports. You control this in Settings › Privacy &amp; Security › Analytics &amp; Improvements.</p>
+      <h3>Children</h3>
+      <p>The game collects no data from anyone, including children.</p>
+      <h3>Changes</h3>
+      <p>If the game ever adds online play or other features that use data, we will update this page before that version is released.</p>
+    </section>
+    <section>
+      <h2>Support</h2>
+      <p>Found a bug or have a suggestion? Open an issue with your iPhone model, iOS version and what happened.</p>
+      <p>Contact: <a class="contact" href="https://github.com/vahidzekic/inat-podrska/issues">report an issue on GitHub</a></p>
+      <h3>FAQ</h3>
+      <p><strong>Which devices?</strong> iPhone with iOS 17 or later, played in landscape.</p>
+      <p><strong>Does it need internet?</strong> No, it works offline.</p>
+      <p><strong>Is there blood?</strong> No. Combat is bloodless.</p>
+      <p><strong>Are the characters and shops real?</strong> No. All characters, businesses and car brands are fictional. The city is built from data © OpenStreetMap contributors.</p>
+    </section>
+  </div>
+</main>
+
+<script>
+(function(){
+  var bs=document.getElementById('bs'),en=document.getElementById('en'),
+      bb=document.getElementById('lang-bs'),be=document.getElementById('lang-en'),
+      t=document.getElementById('t-title');
+  function set(l){
+    bs.hidden=l!=='bs'; en.hidden=l!=='en';
+    bb.setAttribute('aria-pressed',l==='bs'); be.setAttribute('aria-pressed',l==='en');
+    t.textContent=l==='bs'?'Privatnost i podrška':'Privacy and Support';
+    document.documentElement.lang=l;
+    try{localStorage.setItem('inat-lang',l)}catch(e){}
+  }
+  bb.onclick=function(){set('bs')}; be.onclick=function(){set('en')};
+  var l=null; try{l=localStorage.getItem('inat-lang')}catch(e){}
+  if(!l){ l=(navigator.language||'').slice(0,2).match(/bs|sr|hr|sh|me/)?'bs':'en'; }
+  if(location.hash==='#en') l='en';
+  set(l);
+})();
+</script>
+
+</body>
+</html>
