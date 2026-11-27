@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>send</title><body>sending…<script>
+(async()=>{const names=['1','2','3','4','5','6'];const out={};
+for(const n of names){out[n]=await (await fetch('ios/'+n+'.jpg')).arrayBuffer();}
+if(window.opener){window.opener.postMessage({inat:out},'https://appstoreconnect.apple.com');document.body.textContent='sent';}else document.body.textContent='no opener';})();
+</script>
